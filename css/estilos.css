@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f8f9fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background-color:#0a1a31;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background-color:#397772;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    background-color:#d35400;
+}
+
+main{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+.logo img{
+    width:100%;
+    border-radius:10px;
+}
+
+.banner{
+    width:100%;
+    border-radius:10px;
+}
+
+h2{
+    color:#1F2937;
+    margin:20px 0;
+}
+
+.tarjetas{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(20px,1fr));
+    gap:20px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    padding:20px;
+}
+.tarjeta img{
+    width:100%;
+    height: auto;
+    display: block;
+    border-radius:10px;
+    margin-bottom: 15px;
+}
+.boton{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#E67E22;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.boton:hover{
+    background:#d35400;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,400px));
+    gap:20px;
+}
+
+.galeria img{
+    width:380px;
+    border-radius:10px;
+}
+
+figure{
+    background:white;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#000e22;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+
+form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+}
+
+footer{
+    background:#1F2937;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
